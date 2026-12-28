@@ -1,0 +1,31 @@
+---
+import '@fontsource/poppins/latin-300.css'
+import '@fontsource/poppins/latin-400.css'
+import '@fontsource/poppins/latin-500.css'
+import '@fontsource/poppins/latin-600.css'
+import '@fontsource/poppins/latin-700.css'
+import '../styles/theme.css'
+import logo from '../assets/logo-iff.png'
+
+interface Props {
+  title: string
+}
+
+const { title } = Astro.props
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href={logo.src} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+    <footer class="footer">
+      <span>IFF Bom Jesus do Itabapoana · Curso Técnico em Informática</span>
+    </footer>
+  </body>
+</html>
