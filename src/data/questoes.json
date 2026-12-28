@@ -1,265 +1,338 @@
 [
   {
-    "pergunta": "Qual componente é responsável por realizar os principais cálculos do computador?",
+    "tema": "binario",
+    "pergunta": "Quantos bits formam 1 byte?",
     "alternativas": [
-      "Monitor",
-      "Teclado",
-      "Gabinete",
-      "Mouse",
-      "Processador (CPU)"
+      "8",
+      "2",
+      "4",
+      "10",
+      "1.024"
+    ],
+    "correta": 0
+  },
+  {
+    "tema": "binario",
+    "pergunta": "Ligando só os bits que valem 64 e 1, qual número decimal aparece?",
+    "alternativas": [
+      "641",
+      "63",
+      "128",
+      "65",
+      "7"
+    ],
+    "correta": 3
+  },
+  {
+    "tema": "binario",
+    "pergunta": "Qual é o maior número que cabe em 1 byte, com os 8 bits ligados?",
+    "alternativas": [
+      "8",
+      "255",
+      "128",
+      "256",
+      "1.024"
+    ],
+    "correta": 1
+  },
+  {
+    "tema": "binario",
+    "pergunta": "No nome \"João\", quantos bytes a letra \"ã\" usa em UTF-8?",
+    "alternativas": [
+      "1",
+      "3",
+      "4",
+      "8",
+      "2"
     ],
     "correta": 4
   },
   {
-    "pergunta": "Qual componente é usado para armazenar arquivos mesmo quando o computador está desligado?",
-    "alternativas": ["SSD", "RAM", "Processador", "Placa de vídeo", "Cooler"],
+    "tema": "binario",
+    "pergunta": "A letra \"A\" é guardada como o número 65. Como ele fica em 8 bits?",
+    "alternativas": [
+      "01100101",
+      "10000001",
+      "01000001",
+      "00000065",
+      "00100001"
+    ],
+    "correta": 2
+  },
+  {
+    "tema": "pixels",
+    "pergunta": "O que é um pixel?",
+    "alternativas": [
+      "Um tipo de arquivo de foto",
+      "Cada um dos blocos coloridos que formam uma imagem digital",
+      "A lente da câmera",
+      "Uma unidade de velocidade da internet",
+      "O cabo que liga o monitor"
+    ],
+    "correta": 1
+  },
+  {
+    "tema": "pixels",
+    "pergunta": "Quais três cores são combinadas no sistema RGB?",
+    "alternativas": [
+      "Vermelho, amarelo e azul",
+      "Roxo, verde e laranja",
+      "Preto, branco e cinza",
+      "Ciano, magenta e amarelo",
+      "Vermelho, verde e azul"
+    ],
+    "correta": 4
+  },
+  {
+    "tema": "pixels",
+    "pergunta": "Que cor é formada por R = 255, G = 255 e B = 255?",
+    "alternativas": [
+      "Preto",
+      "Vermelho",
+      "Branco",
+      "Cinza escuro",
+      "Azul"
+    ],
+    "correta": 2
+  },
+  {
+    "tema": "pixels",
+    "pergunta": "Entre quais valores vai cada canal (R, G ou B) de um pixel de 8 bits?",
+    "alternativas": [
+      "0 a 255",
+      "0 a 100",
+      "1 a 8",
+      "0 a 1.024",
+      "0 a 360"
+    ],
     "correta": 0
   },
   {
-    "pergunta": "O que significa a sigla IA?",
+    "tema": "pixels",
+    "pergunta": "O que acontece quando a mesma foto é mostrada com mais pixels?",
     "alternativas": [
-      "Internet Avançada",
-      "Instalação Automática",
-      "Interface Avançada",
-      "Inteligência Artificial",
-      "Informação Artificial"
+      "Ela fica mais quadriculada",
+      "Ela fica em preto e branco",
+      "Ela vira um vídeo",
+      "Ela fica mais nítida, com mais detalhes",
+      "Nada muda"
     ],
     "correta": 3
   },
   {
-    "pergunta": "Qual destes é um exemplo de IA?",
+    "tema": "armazenamento",
+    "pergunta": "Qual destas mídias guarda menos dados?",
     "alternativas": [
-      "Um assistente virtual que entende perguntas",
-      "Uma calculadora simples",
-      "Um pendrive vazio",
-      "Um teclado mecânico",
-      "Um cabo HDMI"
-    ],
-    "correta": 0
-  },
-  {
-    "pergunta": "Qual é a principal função da memória RAM?",
-    "alternativas": [
-      "Armazenar arquivos permanentemente",
-      "Armazenar temporariamente dados usados pelos programas",
-      "Processar gráficos",
-      "Resfriar o processador",
-      "Fornecer energia ao computador"
-    ],
-    "correta": 1
-  },
-  {
-    "pergunta": "Qual componente é mais relacionado ao processamento de gráficos e jogos?",
-    "alternativas": [
-      "HD",
-      "Fonte de alimentação",
-      "GPU",
-      "RAM",
-      "Placa de rede"
+      "CD",
+      "DVD",
+      "Disquete",
+      "Pen drive de 32 GB",
+      "HD externo de 1 TB"
     ],
     "correta": 2
   },
   {
-    "pergunta": "Qual é a função de um algoritmo em um sistema de IA?",
+    "tema": "armazenamento",
+    "pergunta": "Uma foto de 5 MB cabe inteira em um disquete de 1,44 MB?",
     "alternativas": [
-      "Armazenar permanentemente os dados",
-      "Controlar os componentes físicos do PC",
-      "Transformar automaticamente tudo em resposta correta",
-      "Definir instruções e etapas para realizar uma tarefa",
-      "Substituir o processador"
+      "Não, cabe menos de um terço dela",
+      "Sim, cabem 3 fotos",
+      "Sim, cabe exatamente 1",
+      "Sim, cabem cerca de 29 fotos",
+      "Não, mas cabe mais da metade"
+    ],
+    "correta": 0
+  },
+  {
+    "tema": "armazenamento",
+    "pergunta": "Aproximadamente quantos disquetes são necessários para guardar 1 GB?",
+    "alternativas": [
+      "7",
+      "70",
+      "7.110",
+      "711",
+      "1.024"
     ],
     "correta": 3
   },
   {
-    "pergunta": "Para que servem os dados no treinamento de uma Inteligência Artificial?",
+    "tema": "armazenamento",
+    "pergunta": "Na escala usada no site, quantos bytes tem 1 KB?",
     "alternativas": [
-      "Aumentar fisicamente a memória do PC",
-      "Resfriar o processador",
-      "Ensinar o modelo a identificar padrões e realizar tarefas",
-      "Substituir a placa-mãe",
-      "Limpar o disco rígido"
+      "8",
+      "1.024",
+      "100",
+      "256",
+      "1.000.000"
+    ],
+    "correta": 1
+  },
+  {
+    "tema": "armazenamento",
+    "pergunta": "Qual é a maior destas unidades?",
+    "alternativas": [
+      "KB",
+      "MB",
+      "GB",
+      "byte",
+      "TB"
+    ],
+    "correta": 4
+  },
+  {
+    "tema": "ordenacao",
+    "pergunta": "Como o Bubble Sort ordena uma lista?",
+    "alternativas": [
+      "Escolhe um pivô e separa menores e maiores",
+      "Sorteia posições até dar certo",
+      "Apaga os números fora de ordem",
+      "Compara vizinhos e troca os que estão fora de ordem",
+      "Divide a lista em cores"
+    ],
+    "correta": 3
+  },
+  {
+    "tema": "ordenacao",
+    "pergunta": "Qual algoritmo escolhe um pivô e separa os menores dos maiores?",
+    "alternativas": [
+      "Bubble Sort",
+      "Quick Sort",
+      "Seleção",
+      "Inserção",
+      "Força bruta"
+    ],
+    "correta": 1
+  },
+  {
+    "tema": "ordenacao",
+    "pergunta": "Como funciona a ordenação por Seleção?",
+    "alternativas": [
+      "Troca apenas vizinhos",
+      "Usa um pivô",
+      "Inverte a lista inteira",
+      "Sorteia um valor para cada posição",
+      "Procura o menor valor restante e o coloca na posição certa"
+    ],
+    "correta": 4
+  },
+  {
+    "tema": "ordenacao",
+    "pergunta": "Numa lista embaralhada como a da corrida, qual costuma terminar primeiro: Quick Sort ou Bubble Sort?",
+    "alternativas": [
+      "Bubble Sort, porque só olha os vizinhos",
+      "Sempre empatam",
+      "Quick Sort, porque costuma fazer menos operações",
+      "Bubble Sort, porque é mais antigo",
+      "Depende da cor das barras"
     ],
     "correta": 2
   },
   {
-    "pergunta": "Qual é a principal diferença entre CPU e GPU?",
+    "tema": "senha",
+    "pergunta": "Qual destas é a senha mais difícil de quebrar?",
     "alternativas": [
-      "A CPU armazena arquivos e a GPU armazena programas",
-      "A GPU substitui completamente a memória RAM",
-      "A CPU é de uso geral, enquanto a GPU é eficiente em operações paralelas",
-      "A CPU é para notebooks e a GPU para servidores",
-      "Não existe diferença entre elas"
-    ],
-    "correta": 2
-  },
-  {
-    "pergunta": "Em Inteligência Artificial, o que pode acontecer quando um modelo apresenta overfitting?",
-    "alternativas": [
-      "O modelo aprende bem os dados de treino, mas falha com dados novos",
-      "O modelo não consegue aprender nenhum dado",
-      "O computador fica fisicamente mais lento",
-      "A memória RAM é apagada",
-      "O processador deixa de funcionar"
+      "T7#mKq9!vLx",
+      "123456",
+      "senha123",
+      "brasil",
+      "qwerty"
     ],
     "correta": 0
   },
   {
-    "pergunta": "O que é Machine Learning (Aprendizado de Máquina)?",
+    "tema": "senha",
+    "pergunta": "O que é um ataque de força bruta?",
     "alternativas": [
-      "Uma marca de processadores de alto desempenho",
-      "Um subcampo da IA focado em sistemas que aprendem com dados",
-      "Um tipo de memória usada em servidores",
-      "Um vírus que ataca algoritmos",
-      "A placa-mãe de um robô"
+      "Quebrar o computador fisicamente",
+      "Desligar a internet da vítima",
+      "Apagar os arquivos do usuário",
+      "Pedir a senha por telefone",
+      "Testar muitas combinações até acertar a senha"
     ],
-    "correta": 1
+    "correta": 4
   },
   {
-    "pergunta": "Qual é a principal função da Placa-mãe?",
+    "tema": "senha",
+    "pergunta": "Por que \"p@ssw0rd\" é uma senha ruim, mesmo misturando letras, número e símbolo?",
     "alternativas": [
-      "Resfriar o computador",
-      "Conectar e permitir a comunicação entre todos os componentes",
-      "Fornecer energia diretamente da tomada",
-      "Aumentar os gráficos dos jogos",
-      "Digitar textos automaticamente"
-    ],
-    "correta": 1
-  },
-  {
-    "pergunta": "Qual a principal diferença entre HDD e SSD?",
-    "alternativas": [
-      "O SSD usa partes móveis e o HDD usa memória flash",
-      "O HDD é mais rápido que o SSD",
-      "O SSD usa memória flash (mais rápido), o HDD usa discos magnéticos",
-      "O HDD armazena jogos e o SSD armazena textos",
-      "Nenhuma, são o mesmo componente"
+      "Porque símbolos deixam a senha mais fraca",
+      "Porque é longa demais",
+      "Porque está em listas de senhas comuns e vazadas",
+      "Porque não pode ter o número zero",
+      "Porque só funciona em inglês"
     ],
     "correta": 2
   },
   {
-    "pergunta": "Para que serve a fonte de alimentação em um computador?",
+    "tema": "senha",
+    "pergunta": "O que mais aumenta o número de combinações de uma senha?",
     "alternativas": [
-      "Processar gráficos pesados",
-      "Converter a energia da tomada e distribuí-la aos componentes",
-      "Ler CDs e DVDs",
-      "Aumentar o volume do som",
-      "Executar a Inteligência Artificial"
-    ],
-    "correta": 1
-  },
-  {
-    "pergunta": "O que o famoso Teste de Turing busca avaliar?",
-    "alternativas": [
-      "A velocidade máxima de um processador",
-      "A capacidade de uma máquina exibir comportamento inteligente equivalente ao humano",
-      "A durabilidade de um disco rígido",
-      "O consumo de energia de uma Placa de Vídeo",
-      "A qualidade de uma conexão Wi-Fi"
-    ],
-    "correta": 1
-  },
-  {
-    "pergunta": "O que são Redes Neurais Artificiais no contexto de Inteligência Artificial?",
-    "alternativas": [
-      "Cabos de fibra óptica que conectam supercomputadores",
-      "Modelos computacionais inspirados na estrutura do cérebro humano",
-      "Sistemas de segurança para proteger o Wi-Fi",
-      "Dispositivos físicos que substituem a memória RAM",
-      "Programas para reparar placas-mãe com defeito"
-    ],
-    "correta": 1
-  },
-  {
-    "pergunta": "Qual é a função do cooler (ou sistema de refrigeração) em um computador?",
-    "alternativas": [
-      "Dissipar o calor dos componentes para evitar o superaquecimento",
-      "Aumentar a velocidade da conexão com a internet",
-      "Acelerar o carregamento de arquivos no SSD",
-      "Gerar energia elétrica extra para a GPU",
-      "Limpar a memória RAM automaticamente"
+      "Usar mais caracteres e de tipos variados",
+      "Usar o próprio nome",
+      "Repetir o mesmo número",
+      "Usar só letras minúsculas",
+      "Usar a data de nascimento"
     ],
     "correta": 0
   },
   {
-    "pergunta": "O que é Processamento de Linguagem Natural (PLN/NLP)?",
+    "tema": "senha",
+    "pergunta": "Qual é uma boa prática ao testar a força de uma senha num site de demonstração?",
     "alternativas": [
-      "Um método de limpeza para componentes de computador",
-      "A linguagem usada por programadores para criar a BIOS",
-      "Uma área da IA focada na interação entre computadores e linguagem humana",
-      "O som produzido pelos coolers ao girar em alta velocidade",
-      "Uma técnica para acelerar a leitura de discos rígidos"
+      "Usar a senha do banco",
+      "Usar a senha do e-mail",
+      "Pedir a senha de um colega",
+      "Usar uma senha inventada, nunca uma senha real",
+      "Publicar a senha depois"
     ],
-    "correta": 2
+    "correta": 3
   },
   {
-    "pergunta": "O que é a BIOS/UEFI de um computador?",
+    "tema": "cesar",
+    "pergunta": "Na Cifra de César com deslocamento 3, como fica a palavra \"CASA\"?",
     "alternativas": [
-      "O programa usado para jogar online",
-      "O primeiro software executado ao ligar o PC para inicializar o hardware",
-      "O navegador padrão de internet",
-      "Um antivírus integrado à fonte de alimentação",
-      "O driver responsável apenas pelo som do sistema"
+      "ZXPX",
+      "FDVD",
+      "DBTB",
+      "CASA",
+      "ASAC"
     ],
     "correta": 1
   },
   {
-    "pergunta": "Em aprendizado de máquina, qual a principal diferença entre aprendizado supervisionado e não supervisionado?",
+    "tema": "cesar",
+    "pergunta": "Com deslocamento 1, em que letra o \"Z\" se transforma?",
     "alternativas": [
-      "O supervisionado utiliza dados rotulados; o não supervisionado encontra padrões sem rótulos",
-      "O não supervisionado não necessita de um computador para ser executado",
-      "O supervisionado é exclusivo para robôs físicos",
-      "O não supervisionado é usado apenas em placas de vídeo antigas",
-      "Ambos funcionam de maneira idêntica, mudando apenas o nome"
+      "A",
+      "Y",
+      "Z",
+      "B",
+      "1"
     ],
     "correta": 0
   },
   {
-    "pergunta": "Qual é o papel da memória Cache no processador?",
+    "tema": "cesar",
+    "pergunta": "Como se decifra uma mensagem da Cifra de César sabendo o deslocamento?",
     "alternativas": [
-      "Armazenar todas as fotos e vídeos permanentemente",
-      "Fornecer acesso ultrarrápido a dados frequentemente usados pela CPU",
-      "Substituir o uso de placas de vídeo dedicadas",
-      "Garantir conexão contínua com a internet",
-      "Controlar a velocidade das ventoinhas do PC"
+      "Lendo de trás para frente",
+      "Trocando letras por números binários",
+      "Dobrando o deslocamento",
+      "Voltando cada letra o mesmo número de posições",
+      "Apagando as vogais"
+    ],
+    "correta": 3
+  },
+  {
+    "tema": "cesar",
+    "pergunta": "Por que a Cifra de César é fácil de quebrar?",
+    "alternativas": [
+      "Ela só funciona com números",
+      "Há poucos deslocamentos possíveis e dá para testar todos",
+      "Ela mostra a senha no final",
+      "Ela precisa de internet",
+      "As letras nunca mudam"
     ],
     "correta": 1
-  },
-  {
-    "pergunta": "O que é um 'Prompt' no contexto de Modelos de Linguagem (LLMs) como o ChatGPT?",
-    "alternativas": [
-      "Uma peça física instalada no processador",
-      "A entrada de texto ou instrução dada ao modelo para obter uma resposta",
-      "O tempo que o computador leva para reiniciar",
-      "Um tipo de arquivo de imagem de alta definição",
-      "O erro emitido quando a placa de vídeo falha"
-    ],
-    "correta": 1
-  },
-  {
-    "pergunta": "Qual conector/porta é amplamente utilizado atualmente para transferir áudio e vídeo digitais em alta definição?",
-    "alternativas": ["VGA", "PS/2", "HDMI", "SATA", "Molex"],
-    "correta": 2
-  },
-  {
-    "pergunta": "O que é um 'Visão Computacional' (Computer Vision)?",
-    "alternativas": [
-      "Óculos especiais para reparar placas de circuito",
-      "Campo da IA que permite às máquinas interpretar e entender o mundo visual",
-      "Um tipo de monitor com alta taxa de atualização",
-      "A capacidade do sistema operacional de mudar a cor da tela",
-      "Um teste para verificar se o monitor está com pixels queimados"
-    ],
-    "correta": 1
-  },
-  {
-    "pergunta": "O que é Deep Learning (Aprendizado Profundo)?",
-    "alternativas": [
-      "Subcampo do aprendizado de máquina baseado em redes neurais com muitas camadas",
-      "O ato de armazenar dados no fundo do disco rígido",
-      "Um programa para formatar memórias RAM com defeito",
-      "Um método de refrigeração líquida para servidores de alta capacidade",
-      "Um algoritmo usado exclusivamente para calcular planilhas de texto"
-    ],
-    "correta": 0
   }
 ]

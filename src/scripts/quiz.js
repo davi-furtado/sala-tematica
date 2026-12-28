@@ -15,13 +15,26 @@ function criar(tag, classe, texto) {
   return el
 }
 
-function sortear() {
-  const copia = [...questoes]
+function embaralhar(lista) {
+  const copia = [...lista]
   for (let i = copia.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
     ;[copia[i], copia[j]] = [copia[j], copia[i]]
   }
-  return copia.slice(0, TOTAL)
+  return copia
+}
+
+// sorteia passando por um tema de cada vez, para nenhuma atividade ficar de fora
+function sortear() {
+  const temas = [...new Set(questoes.map((q) => q.tema))].map((t) => questoes.filter((q) => q.tema === t))
+  const filas = embaralhar(temas).map(embaralhar)
+  const escolhidas = []
+  for (let rodada = 0; escolhidas.length < TOTAL; rodada++) {
+    for (const fila of filas) {
+      if (fila[rodada] && escolhidas.length < TOTAL) escolhidas.push(fila[rodada])
+    }
+  }
+  return embaralhar(escolhidas)
 }
 
 function mostrarPergunta() {
