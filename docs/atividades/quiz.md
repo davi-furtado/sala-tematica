@@ -1,10 +1,10 @@
-# Desafio Tech — Hardware & IA 💻🤖
+# Desafio Tech — Sala Temática 💻🤖
 
-Um quiz interativo focado em conhecimentos básicos e intermediários sobre Hardware e Inteligência Artificial. O projeto consome as perguntas dinamicamente através de um arquivo JSON, garantindo partidas únicas a cada carregamento.
+Um quiz interativo focado em conhecimentos sobre os temas das atividades da sala. O projeto consome as perguntas dinamicamente através de um arquivo JSON, garantindo partidas únicas a cada carregamento.
 
 ## 🚀 Funcionalidades
 
-* **Sorteio Dinâmico:** Carrega e embaralha perguntas de um banco de dados local (`questoes.json`), exibindo 10 questões aleatórias por vez.
+* **Sorteio Dinâmico:** Carrega e embaralha perguntas de um banco de dados local (`questoes.json`), exibindo 10 questões por vez, com todos os temas representados.
 * **Validação de Formulário:** Uma pergunta por vez; só avança depois de responder.
 * **Feedback Visual:** Ao finalizar, mostra a pontuação e a revisão de cada pergunta.
 * **Interface Responsiva:** Estruturado de forma semântica com formulários (`<form>` e `<input type="radio">`) e estilizado com CSS próprio.
