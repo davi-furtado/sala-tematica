@@ -1,0 +1,53 @@
+---
+import Layout from '../../../layouts/Layout.astro'
+import '../../../styles/armazenamento.css'
+---
+
+<Layout title="Evolução do armazenamento — Sala Temática IFF">
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-dot"></span>
+    <h1>Quanto cabe numa <span class="hl">mídia</span>?</h1>
+  </div>
+  <p class="subtitle">Escolha uma mídia de armazenamento e um tipo de arquivo, e veja quantos cabem de verdade.</p>
+</header>
+
+<section class="media-section">
+  <span class="section-label">Escolha a mídia</span>
+  <div id="media-cards" class="media-cards" role="listbox" aria-label="Mídia de armazenamento"></div>
+</section>
+
+<section class="content-section">
+  <span class="section-label">Escolha o tipo de conteúdo</span>
+  <div id="content-tabs" class="content-tabs" role="tablist" aria-label="Tipo de conteúdo"></div>
+</section>
+
+<main class="main-layout">
+  <section class="fill-section">
+    <div class="fill-container-wrap">
+      <div id="fill-container" class="fill-container"></div>
+      <div id="fill-overlay" class="fill-overlay" hidden></div>
+    </div>
+    <p id="fill-sentence" class="fill-sentence"></p>
+  </section>
+
+  <aside class="scale-panel">
+    <span class="section-label">Escala de dados</span>
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th>Unidade</th>
+          <th>Equivale a</th>
+        </tr>
+      </thead>
+      <tbody id="scale-table-body"></tbody>
+    </table>
+  </aside>
+</main>
+
+<p id="fun-fact" class="fun-fact"></p>
+</Layout>
+
+<script>
+  import '../../../scripts/armazenamento.js'
+</script>

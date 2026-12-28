@@ -1,0 +1,40 @@
+---
+import Layout from '../../layouts/Layout.astro'
+import '../../styles/quiz.css'
+---
+
+<Layout title="Desafio Tech — Sala Temática IFF">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <h1>Desafio <span class="hl">Tech</span></h1>
+    </div>
+    <p class="subtitle">Teste seu conhecimento sobre Hardware e IA.</p>
+  </header>
+
+  <main class="quiz">
+    <form id="quiz-form" class="quiz-card">
+      <p id="quiz-contador" class="quiz-contador" aria-live="polite"></p>
+      <progress id="quiz-progresso" max="10" value="0" aria-label="Perguntas respondidas"></progress>
+      <fieldset>
+        <legend id="quiz-pergunta" tabindex="-1"></legend>
+        <div id="quiz-alternativas" class="alternativas"></div>
+      </fieldset>
+      <div class="quiz-nav">
+        <button id="btn-voltar" class="btn-ghost" type="button">Voltar</button>
+        <button id="btn-avancar" class="btn-solid" type="submit" disabled>Próxima</button>
+      </div>
+    </form>
+
+    <section id="resultado" class="quiz-card" hidden>
+      <h2 id="resultado-titulo" tabindex="-1">Resultado</h2>
+      <p id="pontuacao" class="pontuacao"></p>
+      <button id="btn-refazer" class="btn-solid" type="button">Refazer quiz</button>
+      <ol id="revisao" class="revisao"></ol>
+    </section>
+  </main>
+</Layout>
+
+<script>
+  import '../../scripts/quiz.js'
+</script>
