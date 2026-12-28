@@ -2,6 +2,8 @@
 
 Conteúdo para a **Sala Temática** do **Curso Técnico em Informática**.
 
+Feito por Davi Reis Furtado com o professor Everaldo Júnior para a XIV Mostra do Conhecimento do IFF Bom Jesus do Itabapoana, em 2026.
+
 Site estático feito com [Astro](https://astro.build) e publicado no GitHub Pages.
 
 ## Como rodar
