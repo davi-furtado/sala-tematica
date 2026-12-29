@@ -1,10 +1,28 @@
+<div align="center">
+
 # Sala Temática
+
+_Atividades interativas sobre computação._
+
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](LICENSE)
+
+🇧🇷 Português | [🇺🇸 English](en.md)
+
+[Acessar o site](https://davi-furtado.github.io/sala-tematica/)
+
+</div>
+
+## Sobre
 
 Site com atividades interativas sobre computação, feito para a **Sala Temática** do **Curso Técnico em Informática**.
 
-[Acesse o site](https://davi-furtado.github.io/sala-tematica/)
-
 ![Página inicial da Sala Temática, com a lista de atividades](docs/sala-tematica.png)
+
+Feito por Davi Reis Furtado com o professor Everaldo Júnior para a XIV Mostra do Conhecimento do IFF Bom Jesus do Itabapoana, em 2026.
 
 ## Funcionalidades
 
@@ -18,37 +36,65 @@ Site com atividades interativas sobre computação, feito para a **Sala Temátic
 
 A descrição de cada atividade está em [`docs/atividades/`](docs/atividades/).
 
-## Tecnologias
+## Instalação
 
-- [Astro](https://astro.build)
-- [Poppins](https://fontsource.org/fonts/poppins), distribuída pelo Fontsource
+### Requisitos
 
-## Como executar
+- [Node.js](https://nodejs.org/) 22.23.4 ou mais novo
 
-É necessário ter o [Node.js](https://nodejs.org/) 22.23.4 ou mais novo.
+### Passo a passo
 
 ```bash
 git clone https://github.com/davi-furtado/sala-tematica.git
 cd sala-tematica
 npm install
+```
+
+## Como usar
+
+[Acesse o site](https://davi-furtado.github.io/sala-tematica/) e toque num card para abrir a atividade. Para abrir no seu computador:
+
+```bash
 npm run dev      # servidor de desenvolvimento
 ```
 
-Outros comandos:
+## Desenvolvimento
+
+### Tecnologias
+
+- [Astro](https://astro.build)
+- [Poppins](https://fontsource.org/fonts/poppins), distribuída pelo Fontsource
+
+### Outros comandos
 
 ```bash
 npm run build    # gera o site em dist/
 npm run preview  # serve o que foi gerado
 ```
 
-## Publicação
+### Publicação
 
 Cada push na `main` publica o site no GitHub Pages pelo workflow `.github/workflows/deploy-pages.yml`. Em *Settings → Pages*, a fonte precisa estar como **GitHub Actions**.
 
+## Histórico de versões
+
+Ainda não há versões publicadas. Todas as mudanças estão no [histórico de commits](https://github.com/davi-furtado/sala-tematica/commits/main).
+
+## Como contribuir
+
+Encontrou um erro ou tem uma ideia? Abra uma [issue](https://github.com/davi-furtado/sala-tematica/issues). Para enviar uma mudança:
+
+1. Faça um [fork](https://github.com/davi-furtado/sala-tematica/fork) do repositório.
+2. Crie um branch: `git checkout -b minha-mudanca`.
+3. Faça o commit: `git commit -m "Descreva a mudança"`.
+4. Envie o branch: `git push origin minha-mudanca`.
+5. Abra um pull request.
+
 ## Autores
 
-Feito por Davi Reis Furtado com o professor Everaldo Júnior para a XIV Mostra do Conhecimento do IFF Bom Jesus do Itabapoana, em 2026.
+- [Davi Reis Furtado](https://github.com/davi-furtado)
+- Prof. Everaldo Júnior
 
 ## Licença
 
-Este projeto está disponível sob a licença MIT. Acesse o arquivo [LICENSE](LICENSE) para mais informações.
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
