@@ -5,6 +5,8 @@
 
    - /index, /index.html            → /
    - /comunidade.html               → /comunidade
+   - /a, se só existir a/index     → /a/
+   - /a/, se só existir a           → /a, com um aviso no terminal (o GitHub Pages mostra a 404)
    - qualquer endereço sem página   → responde a página 404 com status 404
    Só mexe em navegações (GET/HEAD que aceitam HTML); arquivos, scripts e imagens seguem direto.
    ========================================================= */
@@ -95,13 +97,22 @@ export default function roteador404() {
           res.setHeader('Location', base.replace(/\/$/, '') + p + '/' + search)
           return res.end()
         }
+        if (p !== '/' && p.endsWith('/') && sit.arquivo && !sit.pasta) {
+          const certo = p.slice(0, -1)
+          console.warn(
+            `${decodeURI(p)} não existe, te redirecionamos para ${decodeURI(certo)}.`
+          )
+          res.statusCode = 302
+          res.setHeader('Location', base.replace(/\/$/, '') + certo + search)
+          return res.end()
+        }
         const ehNavegacao = req.headers.accept?.includes('text/html')
-        const arquivoComBarra = p.endsWith('/') && sit.arquivo && !sit.pasta
         if (
           ehNavegacao &&
           tem('src/pages/404.astro', 'public/404.html') &&
           p !== '/' &&
-          (arquivoComBarra || (!sit.arquivo && !sit.pasta))
+          !sit.arquivo &&
+          !sit.pasta
         ) {
           const html = await buscar404(servidor)
           if (html) {
