@@ -87,6 +87,85 @@ npm run preview  # serve o que foi gerado
 
 Cada push na `main` publica o site no GitHub Pages pelo workflow `.github/workflows/deploy-pages.yml`. Em *Settings → Pages*, a fonte precisa estar como **GitHub Actions**.
 
+### Estrutura
+
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
+
+```text
+sala-tematica/
+├── .github/
+│   └── workflows/
+│       └── deploy-pages.yml  # publicação no GitHub Pages
+├── docs/
+│   ├── atividades/           # explicação de cada atividade
+│   │   ├── armazenamento.md
+│   │   ├── binario.md
+│   │   ├── cesar.md
+│   │   ├── ordenacao.md
+│   │   ├── pixels.md
+│   │   ├── quiz.md
+│   │   └── senha.md
+│   └── sala-tematica.png
+├── src/
+│   ├── assets/
+│   │   ├── icons/
+│   │   │   ├── apple-touch-icon.png
+│   │   │   └── favicon-32.png
+│   │   └── logo-iff.png
+│   ├── data/
+│   │   └── questoes.json     # perguntas do quiz
+│   ├── layouts/
+│   │   └── Layout.astro      # estrutura comum das páginas
+│   ├── pages/                # uma página por atividade
+│   │   ├── hardware/
+│   │   │   ├── armazenamento/
+│   │   │   │   └── index.astro
+│   │   │   ├── binario/
+│   │   │   │   └── index.astro
+│   │   │   └── pixels/
+│   │   │       └── index.astro
+│   │   ├── logica/
+│   │   │   └── ordenacao/
+│   │   │       └── index.astro
+│   │   ├── quiz/
+│   │   │   └── index.astro
+│   │   ├── seguranca/
+│   │   │   ├── cesar/
+│   │   │   │   └── index.astro
+│   │   │   └── senha/
+│   │   │       └── index.astro
+│   │   └── index.astro
+│   ├── scripts/              # um script por atividade
+│   │   ├── armazenamento.js
+│   │   ├── binario.js
+│   │   ├── cesar.js
+│   │   ├── ordenacao.js
+│   │   ├── pixels.js
+│   │   ├── quiz.js
+│   │   └── senha.js
+│   └── styles/               # tema e estilos de cada atividade
+│       ├── armazenamento.css
+│       ├── binario.css
+│       ├── cesar.css
+│       ├── hub.css           # página inicial
+│       ├── ordenacao.css
+│       ├── pixels.css
+│       ├── quiz.css
+│       ├── senha.css
+│       └── theme.css
+├── .dockerignore
+├── .editorconfig
+├── .gitignore
+├── astro.config.mjs          # configuração do Astro
+├── Dockerfile                # imagem Docker
+├── en.md                     # este README em inglês
+├── LICENSE
+├── nginx.conf                # servidor da imagem Docker
+├── package-lock.json
+├── package.json
+└── README.md
+```
+
 ## Histórico de versões
 
 Ainda não há versões publicadas. Todas as mudanças estão no [histórico de commits](https://github.com/davi-furtado/sala-tematica/commits/main).

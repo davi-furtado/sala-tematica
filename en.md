@@ -87,6 +87,85 @@ npm run preview  # serves the generated site
 
 Every push to `main` publishes the site to GitHub Pages through the `.github/workflows/deploy-pages.yml` workflow. In *Settings → Pages*, the source must be **GitHub Actions**.
 
+### Structure
+
+Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); the comments were added by hand:
+
+```text
+sala-tematica/
+├── .github/
+│   └── workflows/
+│       └── deploy-pages.yml  # publishes to GitHub Pages
+├── docs/
+│   ├── atividades/           # explanation of each activity
+│   │   ├── armazenamento.md
+│   │   ├── binario.md
+│   │   ├── cesar.md
+│   │   ├── ordenacao.md
+│   │   ├── pixels.md
+│   │   ├── quiz.md
+│   │   └── senha.md
+│   └── sala-tematica.png
+├── src/
+│   ├── assets/
+│   │   ├── icons/
+│   │   │   ├── apple-touch-icon.png
+│   │   │   └── favicon-32.png
+│   │   └── logo-iff.png
+│   ├── data/
+│   │   └── questoes.json     # quiz questions
+│   ├── layouts/
+│   │   └── Layout.astro      # structure shared by the pages
+│   ├── pages/                # one page per activity
+│   │   ├── hardware/
+│   │   │   ├── armazenamento/
+│   │   │   │   └── index.astro
+│   │   │   ├── binario/
+│   │   │   │   └── index.astro
+│   │   │   └── pixels/
+│   │   │       └── index.astro
+│   │   ├── logica/
+│   │   │   └── ordenacao/
+│   │   │       └── index.astro
+│   │   ├── quiz/
+│   │   │   └── index.astro
+│   │   ├── seguranca/
+│   │   │   ├── cesar/
+│   │   │   │   └── index.astro
+│   │   │   └── senha/
+│   │   │       └── index.astro
+│   │   └── index.astro
+│   ├── scripts/              # one script per activity
+│   │   ├── armazenamento.js
+│   │   ├── binario.js
+│   │   ├── cesar.js
+│   │   ├── ordenacao.js
+│   │   ├── pixels.js
+│   │   ├── quiz.js
+│   │   └── senha.js
+│   └── styles/               # theme and styles of each activity
+│       ├── armazenamento.css
+│       ├── binario.css
+│       ├── cesar.css
+│       ├── hub.css           # home page
+│       ├── ordenacao.css
+│       ├── pixels.css
+│       ├── quiz.css
+│       ├── senha.css
+│       └── theme.css
+├── .dockerignore
+├── .editorconfig
+├── .gitignore
+├── astro.config.mjs          # Astro settings
+├── Dockerfile                # Docker image
+├── en.md
+├── LICENSE
+├── nginx.conf                # server of the Docker image
+├── package-lock.json
+├── package.json
+└── README.md                 # this README in Portuguese
+```
+
 ## Release history
 
 There are no published releases yet. Every change is in the [commit history](https://github.com/davi-furtado/sala-tematica/commits/main).
