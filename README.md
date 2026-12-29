@@ -56,10 +56,10 @@ Em vez dos passos acima, com o [Docker](https://docs.docker.com/get-started/get-
 
 ```bash
 docker build -t sala-tematica .
-docker run --rm -p 8080:8080 sala-tematica
+docker run --rm -p 80:8080 sala-tematica
 ```
 
-Abra `http://localhost:8080/sala-tematica/`.
+Abra `http://localhost/sala-tematica/`. Se a porta 80 estiver ocupada, troque `80:8080` por `8080:8080` e abra na porta 8080.
 
 ## Como usar
 
@@ -68,6 +68,8 @@ Abra `http://localhost:8080/sala-tematica/`.
 ```bash
 npm run dev      # servidor de desenvolvimento
 ```
+
+Abra `http://localhost/sala-tematica/`. O servidor usa a porta 80; se ela estiver ocupada ou bloqueada, rode `npm run dev -- --port 4321`.
 
 ## Desenvolvimento
 

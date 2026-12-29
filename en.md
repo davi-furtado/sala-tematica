@@ -56,10 +56,10 @@ Instead of the steps above, with [Docker](https://docs.docker.com/get-started/ge
 
 ```bash
 docker build -t sala-tematica .
-docker run --rm -p 8080:8080 sala-tematica
+docker run --rm -p 80:8080 sala-tematica
 ```
 
-Open `http://localhost:8080/sala-tematica/`.
+Open `http://localhost/sala-tematica/`. If port 80 is busy, replace `80:8080` with `8080:8080` and open port 8080.
 
 ## Usage
 
@@ -68,6 +68,8 @@ Open `http://localhost:8080/sala-tematica/`.
 ```bash
 npm run dev      # development server
 ```
+
+Open `http://localhost/sala-tematica/`. The server uses port 80; if it is busy or blocked, run `npm run dev -- --port 4321`.
 
 ## Development
 
