@@ -159,6 +159,7 @@ sala-tematica/
 │       └── theme.css
 ├── .dockerignore
 ├── .editorconfig
+├── .gitattributes
 ├── .gitignore
 ├── astro.config.mjs          # configuração do Astro
 ├── Dockerfile                # imagem Docker
