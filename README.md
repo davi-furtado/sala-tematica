@@ -69,7 +69,7 @@ Abra `http://localhost/sala-tematica/`. Se a porta 80 estiver ocupada, troque `8
 npm run dev      # servidor de desenvolvimento
 ```
 
-Abra `http://localhost/sala-tematica/`. O servidor usa a porta 80; se ela estiver ocupada ou bloqueada, rode `npm run dev -- --port 4321`.
+Abra `http://localhost`, ou `http://IP-DO-PC` no celular ligado à mesma rede. O servidor usa a porta 80; se ela estiver ocupada ou bloqueada, rode `npm run dev -- --port 4321`.
 
 ## Desenvolvimento
 
@@ -108,6 +108,8 @@ sala-tematica/
 │   │   ├── quiz.md
 │   │   └── senha.md
 │   └── sala-tematica.png
+├── integracoes/
+│   └── roteador-404.mjs      # servidor local com URLs limpas e 404
 ├── src/
 │   ├── assets/
 │   │   ├── icons/
