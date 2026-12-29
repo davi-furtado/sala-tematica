@@ -10,7 +10,7 @@ _Interactive activities about computing._
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 [![License MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
-🇺🇸 English | [🇧🇷 Português](README.md)
+[🇧🇷 Português](README.md) | 🇺🇸 English
 
 [Visit the site](https://davi-furtado.github.io/sala-tematica/)
 
