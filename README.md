@@ -50,6 +50,17 @@ cd sala-tematica
 npm install
 ```
 
+### Com Docker
+
+Em vez dos passos acima, com o [Docker](https://docs.docker.com/get-started/get-docker/) instalado, rode na pasta do projeto:
+
+```bash
+docker build -t sala-tematica .
+docker run --rm -p 8080:8080 sala-tematica
+```
+
+Abra `http://localhost:8080/sala-tematica/`.
+
 ## Como usar
 
 [Acesse o site](https://davi-furtado.github.io/sala-tematica/) e toque num card para abrir a atividade. Para abrir no seu computador:

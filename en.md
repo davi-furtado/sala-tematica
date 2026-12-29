@@ -50,6 +50,17 @@ cd sala-tematica
 npm install
 ```
 
+### With Docker
+
+Instead of the steps above, with [Docker](https://docs.docker.com/get-started/get-docker/) installed, run this in the project folder:
+
+```bash
+docker build -t sala-tematica .
+docker run --rm -p 8080:8080 sala-tematica
+```
+
+Open `http://localhost:8080/sala-tematica/`.
+
 ## Usage
 
 [Visit the site](https://davi-furtado.github.io/sala-tematica/) and tap a card to open the activity. To open it on your computer:
