@@ -69,7 +69,7 @@ Open `http://localhost/sala-tematica/`. If port 80 is busy, replace `80:8080` wi
 npm run dev      # development server
 ```
 
-Open `http://localhost/sala-tematica/`. The server uses port 80; if it is busy or blocked, run `npm run dev -- --port 4321`.
+Open `http://localhost`, or `http://PC-IP` on a phone on the same network. The server uses port 80; if it is busy or blocked, run `npm run dev -- --port 4321`.
 
 ## Development
 
@@ -108,6 +108,8 @@ sala-tematica/
 │   │   ├── quiz.md
 │   │   └── senha.md
 │   └── sala-tematica.png
+├── integracoes/
+│   └── roteador-404.mjs      # local server with clean URLs and 404
 ├── src/
 │   ├── assets/
 │   │   ├── icons/
