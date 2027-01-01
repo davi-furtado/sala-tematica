@@ -4,11 +4,12 @@
 
 _Atividades interativas sobre computação._
 
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](LICENSE)
+<img src="docs/icons/astro.svg" width="48" height="48" alt="Astro" title="Astro" />
+<img src="docs/icons/html5.svg" width="48" height="48" alt="HTML5" title="HTML5" />
+<img src="docs/icons/css3.svg" width="48" height="48" alt="CSS" title="CSS" />
+<img src="docs/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
+
+[![Licença MIT](docs/icons/licenca-mit.svg)](LICENSE)
 
 🇧🇷 Português | [🇺🇸 English](en.md)
 
@@ -91,7 +92,7 @@ Cada push na `main` publica o site no GitHub Pages pelo workflow `.github/workfl
 
 ### Estrutura
 
-Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n -i "docs/icons/*"`); os comentários foram acrescentados à mão:
 
 ```text
 sala-tematica/
@@ -107,6 +108,7 @@ sala-tematica/
 │   │   ├── pixels.md
 │   │   ├── quiz.md
 │   │   └── senha.md
+│   ├── icons/                # imagens deste README e os links delas
 │   └── sala-tematica.png
 ├── integracoes/
 │   └── roteador-404.mjs      # servidor local com URLs limpas e 404
