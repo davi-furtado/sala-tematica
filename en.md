@@ -4,11 +4,10 @@
 
 _Interactive activities about computing._
 
-<img src="docs/icons/astro.svg" width="48" height="48" alt="Astro" title="Astro" />
-<img src="docs/icons/html5.svg" width="48" height="48" alt="HTML5" title="HTML5" />
-<img src="docs/icons/css3.svg" width="48" height="48" alt="CSS" title="CSS" />
-<img src="docs/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
-
+![Astro](docs/icons/astro.svg)
+![HTML5](docs/icons/html5.svg)
+![CSS](docs/icons/css3.svg)
+![JavaScript](docs/icons/javascript.svg)
 [![License MIT](docs/icons/license-mit.svg)](LICENSE)
 
 [🇧🇷 Português](README.md) | 🇺🇸 English
