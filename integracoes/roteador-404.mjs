@@ -1,15 +1,18 @@
-/* =========================================================
-   ROTEADOR-404 — imita o GitHub Pages no servidor de desenvolvimento (astro dev).
-   (O astro preview já serve dist/404.html com status 404 sozinho.)
-   Inspirado no router.js de web/vite (neste repositorio de templates).
+/*
+  =========================================================
+  ROTEADOR-404 — imita o GitHub Pages no servidor de desenvolvimento (astro dev).
+  (O astro preview já serve dist/404.html com status 404 sozinho.)
+  Inspirado no router.js de web/vite (neste repositorio de templates).
 
-   - /index, /index.html            → /
-   - /comunidade.html               → /comunidade
-   - /a, se só existir a/index     → /a/
-   - /a/, se só existir a           → /a, com um aviso no terminal (o GitHub Pages mostra a 404)
-   - qualquer endereço sem página   → responde a página 404 com status 404
-   Só mexe em navegações (GET/HEAD que aceitam HTML); arquivos, scripts e imagens seguem direto.
-   ========================================================= */
+  - /index, /index.html            → /
+  - /comunidade.html               → /comunidade
+  - /a, se só existir a/index     → /a/
+  - /a/, se só existir a           → /a, com um aviso no terminal (o GitHub Pages mostra a 404)
+  - qualquer endereço sem página   → responde a página 404 com status 404
+  Só mexe em navegações (GET/HEAD que aceitam HTML); arquivos, scripts e imagens seguem direto.
+  =========================================================
+*/
+
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
